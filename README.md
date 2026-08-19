@@ -37,7 +37,7 @@ I build web projects that blend interactive front‑end engineering with user‑
 ## Portfolio
 
 Explore live demos, case studies and design work on my portfolio:  
-**https://lucas-balduino.github.io/Portifolio/**
+**https://lucasbalduino.vercel.app**
 
 ---
 
